@@ -1,0 +1,6 @@
+streamlit>=1.36
+Pillow>=10.0
+numpy>=1.26
+gTTS>=2.5
+# Optional: install TensorFlow separately if training/using a CNN model.
+# tensorflow>=2.16

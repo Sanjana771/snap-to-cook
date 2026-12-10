@@ -1,0 +1,1 @@
+No trained model weights are included. Run train_model.py after preparing a labelled dataset. Do not claim model accuracy until you evaluate it on a separate held-out test set.
